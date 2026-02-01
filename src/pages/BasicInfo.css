@@ -1,0 +1,69 @@
+.basic-info-page__hint {
+  font-size: 0.9375rem;
+  color: #666;
+  margin: -8px 0 16px;
+}
+
+.basic-info-page__section {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.basic-info-page__section-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 14px;
+}
+
+.basic-info-page__row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.basic-info-page__radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #333;
+}
+
+.basic-info-page__radio input {
+  flex-shrink: 0;
+}
+
+.basic-info-page__check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  cursor: pointer;
+  font-size: 1rem;
+  color: #333;
+}
+
+.basic-info-page__check input {
+  flex-shrink: 0;
+}
+
+.basic-info-page .form-field__label--optional::after {
+  content: '（選填）';
+  font-weight: 400;
+  color: #999;
+  margin-left: 4px;
+}
+
+.basic-info-page__nav {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.basic-info-page__nav .btn-primary,
+.basic-info-page__nav .btn-secondary {
+  flex: 1;
+}

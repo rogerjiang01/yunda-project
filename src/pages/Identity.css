@@ -1,0 +1,296 @@
+.identity-page__hint {
+    font-size: 0.9375rem;
+    color: #666;
+    margin: -8px 0 16px;
+}
+
+.identity-page__hint--bottom {
+    margin: 20px 0 0;
+    padding-top: 16px;
+    border-top: 1px solid #eee;
+}
+
+.identity-page__trust {
+    color: var(--yuanta-blue);
+    font-weight: 500;
+}
+
+.identity-page__birth {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.identity-page__birth .form-field__input {
+    flex: 1;
+    min-width: 0;
+}
+
+.identity-page__birth-sep {
+    color: #999;
+    flex-shrink: 0;
+}
+
+.identity-page__section {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #eee;
+}
+
+.identity-page__section-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 12px;
+}
+
+.identity-page__yesno {
+    margin-bottom: 14px;
+}
+
+.identity-page__yesno-btns {
+    display: flex;
+    gap: 12px;
+    margin-top: 6px;
+}
+
+.identity-page__yesno-btn {
+    padding: 10px 24px;
+    border: 1px solid var(--yuanta-gray);
+    border-radius: var(--radius);
+    background: #fff;
+    font-size: 1rem;
+    color: #333;
+    cursor: pointer;
+    transition:
+        border-color 0.2s,
+        background 0.2s,
+        color 0.2s;
+}
+
+.identity-page__yesno-btn.active {
+    border-color: var(--yuanta-blue);
+    background: rgba(0, 91, 172, 0.08);
+    color: var(--yuanta-blue);
+    font-weight: 500;
+}
+
+.identity-page__yesno-btn:hover:not(.active) {
+    border-color: var(--yuanta-blue-pale);
+}
+
+.identity-page__statement {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 12px;
+    cursor: pointer;
+    font-size: 1rem;
+    color: #333;
+}
+
+.identity-page__statement input {
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.identity-page__disability-types {
+    margin: 12px 0 16px;
+    padding-left: 16px;
+    border-left: 3px solid var(--yuanta-blue-pale);
+}
+
+.identity-page__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+}
+
+.identity-page__chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 10px;
+    border: 1px solid var(--yuanta-gray);
+    border-radius: var(--radius);
+    font-size: 1rem;
+    color: #333;
+    cursor: pointer;
+    background: #fff;
+    transition:
+        border-color 0.2s,
+        background 0.2s;
+}
+
+.identity-page__chip input {
+    flex-shrink: 0;
+}
+
+.identity-page__chip:has(input:checked) {
+    border-color: var(--yuanta-blue);
+    background: rgba(0, 91, 172, 0.06);
+    color: var(--yuanta-blue);
+}
+
+.identity-page__privacy {
+    font-size: 0.9375rem;
+    color: #666;
+    margin: 0 0 16px 0;
+    padding: 12px;
+    background: #f8f9fa;
+    border-radius: var(--radius);
+}
+
+.identity-page__divider {
+    width: 100%;
+    height: 1px;
+    background: var(--yuanta-gray);
+    opacity: 0.5;
+    margin: 20px 0;
+}
+
+/* 輸入列：輸入框 + 右側按鈕 */
+.identity-page__input-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.identity-page__input-row .form-field__input {
+    flex: 1;
+    min-width: 0;
+}
+
+/* 發送驗證碼：有底色 + 白字，倒數時灰底 */
+.identity-page__btn-send {
+    flex-shrink: 0;
+    padding: 12px 16px;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: #fff;
+    background: var(--yuanta-blue);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s;
+}
+
+.identity-page__btn-send:hover:not(:disabled) {
+    background: var(--yuanta-blue-light);
+}
+
+.identity-page__btn-send:disabled {
+    background: var(--yuanta-gray);
+    color: #fff;
+    cursor: not-allowed;
+}
+
+/* 驗證碼核對：無底色，僅文字顏色；核對成功後改為成功色 */
+.identity-page__btn-verify {
+    flex-shrink: 0;
+    padding: 12px 16px;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--yuanta-blue);
+    background: transparent;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: color 0.2s;
+}
+
+.identity-page__btn-verify:hover:not(:disabled) {
+    color: var(--yuanta-blue-light);
+}
+
+.identity-page__btn-verify:disabled {
+    color: #52c41a;
+    cursor: default;
+}
+
+.identity-page__input--success {
+    border-color: #52c41a !important;
+    box-shadow: 0 0 0 2px rgba(82, 196, 26, 0.2);
+}
+
+.identity-page__verify-success {
+    font-size: 0.9375rem;
+    color: #52c41a;
+    font-weight: 500;
+    margin: 6px 0 0;
+}
+
+/* 確認發送彈窗 */
+.identity-page__confirm-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.identity-page__confirm-dialog {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 24px;
+    width: 100%;
+    max-width: 320px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15);
+}
+
+.identity-page__confirm-title {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin: 0 0 12px;
+}
+
+.identity-page__confirm-text {
+    font-size: 1rem;
+    color: #666;
+    margin: 0 0 20px;
+    line-height: 1.5;
+}
+
+.identity-page__confirm-actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+.identity-page__btn-cancel {
+    padding: 10px 20px;
+    border: 1px solid var(--yuanta-gray);
+    border-radius: var(--radius);
+    font-size: 1rem;
+    font-weight: 500;
+    color: #333;
+    background: #fff;
+    cursor: pointer;
+}
+
+.identity-page__btn-cancel:hover {
+    border-color: var(--yuanta-blue-pale);
+    color: var(--yuanta-blue);
+}
+
+.identity-page__btn-confirm {
+    padding: 10px 20px;
+    border: none;
+    border-radius: var(--radius);
+    font-size: 1rem;
+    font-weight: 600;
+    color: #fff;
+    background: var(--yuanta-blue);
+    cursor: pointer;
+}
+
+.identity-page__btn-confirm:hover {
+    background: var(--yuanta-blue-light);
+}

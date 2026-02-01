@@ -1,0 +1,44 @@
+.credit-page__hint {
+  font-size: 0.9375rem;
+  color: #666;
+  margin: -8px 0 16px;
+}
+
+.credit-page .form-field__select {
+  height: 48px;
+  padding: 12px 14px;
+  cursor: pointer;
+  appearance: auto;
+}
+
+.credit-page__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.credit-page__chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border: 1px solid var(--yuanta-gray);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  color: #333;
+  cursor: pointer;
+  background: #fff;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.credit-page__chip input {
+  flex-shrink: 0;
+}
+
+.credit-page__chip:has(input:checked) {
+  border-color: var(--yuanta-blue);
+  background: rgba(0, 91, 172, 0.06);
+  color: var(--yuanta-blue);
+  font-weight: 500;
+}

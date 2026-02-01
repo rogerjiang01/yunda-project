@@ -1,0 +1,124 @@
+/* 登入封面頁 */
+.login-cover {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background: #005BAC url("/cover.png") no-repeat center top;
+  background-size: cover;
+}
+
+.login-cover__form {
+  flex-shrink: 0;
+  padding: 16px 20px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  background: transparent;
+}
+
+.login-cover__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-cover__label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+.login-cover__input {
+  width: 100%;
+  height: 52px;
+  padding: 14px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: var(--radius);
+  font-size: 1rem;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+.login-cover__input::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.login-cover__input:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.9);
+  background: rgba(255, 255, 255, 0.18);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.15);
+}
+
+.login-cover__input:-webkit-autofill,
+.login-cover__input:-webkit-autofill:hover,
+.login-cover__input:-webkit-autofill:focus {
+  -webkit-text-fill-color: #fff;
+  -webkit-box-shadow: 0 0 0 1000px rgba(0, 91, 172, 0.4) inset;
+  caret-color: #fff;
+}
+
+.login-cover__submit {
+  margin-top: 8px;
+  height: 52px;
+  width: 100%;
+  padding: 16px 24px;
+  border: 2px solid #fff;
+  border-radius: var(--radius);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #fff;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.05s;
+}
+
+.login-cover__submit:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.login-cover__submit:active {
+  transform: scale(0.99);
+}
+
+.login-cover__links {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-top: 4px;
+}
+
+.login-cover__divider {
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.4);
+  margin: 4px 0;
+}
+
+.login-cover__link {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+.login-cover__link:hover {
+  color: var(--yuanta-orange, #EA5F00);
+  text-decoration: underline;
+}
+
+.login-cover__link--secondary {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.login-cover__link--secondary:hover {
+  color: #fff;
+}

@@ -1,0 +1,40 @@
+.basic-info-layout {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.basic-info-layout__progress {
+  margin-bottom: 20px;
+}
+
+.basic-info-layout__progress-text {
+  font-size: 1rem;
+  color: #666;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.basic-info-layout__progress-bar {
+  height: 8px;
+  background: #e8ecf0;
+  border-radius: 4px;
+  overflow: hidden;
+  display: inline-block;
+  vertical-align: middle;
+  width: calc(100% - 48px);
+  margin-right: 8px;
+}
+
+.basic-info-layout__progress-fill {
+  height: 100%;
+  background: var(--yuanta-blue);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.basic-info-layout__progress-pct {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--yuanta-blue);
+  vertical-align: middle;
+}
