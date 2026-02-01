@@ -1,11 +1,23 @@
-import { useState } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import './Login.css'
 
 export function Login() {
   const navigate = useNavigate()
+  const coverRef = useRef<HTMLDivElement>(null)
   const [account, setAccount] = useState('')
   const [password, setPassword] = useState('')
+
+  /* 雙指 touchmove 時阻止預設行為，避免整頁被拖曳 */
+  useEffect(() => {
+    const el = coverRef.current
+    if (!el) return
+    const handler = (e: TouchEvent) => {
+      if (e.touches.length >= 2) e.preventDefault()
+    }
+    el.addEventListener('touchmove', handler, { passive: false })
+    return () => el.removeEventListener('touchmove', handler)
+  }, [])
 
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault()
@@ -23,7 +35,7 @@ export function Login() {
   }
 
   return (
-    <div className="login-cover">
+    <div className="login-cover" ref={coverRef}>
       <form id="main" className="login-cover__form" onSubmit={handleLogin} tabIndex={-1}>
         <div className="login-cover__field">
           <label className="login-cover__label" htmlFor="account">
